@@ -166,7 +166,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [Domain Name Brainstormer](./domain-name-brainstormer/) - Generates creative domain name ideas and checks availability across multiple TLDs including .com, .io, .dev, and .ai extensions.
 - [Internal Comms](./internal-comms/) - Helps write internal communications including 3P updates, company newsletters, FAQs, status reports, and project updates using company-specific formats.
 - [Lead Research Assistant](./lead-research-assistant/) - Identifies and qualifies high-quality leads by analyzing your product, searching for target companies, and providing actionable outreach strategies.
-- [Trendstec Reply](https://github.com/MylesNdlovu/trendstec-reply-mcp/tree/main/skills/trendstec-reply) - Deploys an AI receptionist for a small business (website chat and Telegram) from its website: reads the site into answers, sets hours and keyword replies, returns the embed code and pulls captured leads, via the hosted Trendstec Reply MCP server.
+- [Trendstec Reply](https://github.com/Trendstec/reply-mcp/tree/main/skills/trendstec-reply) - Deploys an AI receptionist for a small business (website chat and Telegram) from its website: reads the site into answers, sets hours and keyword replies, returns the embed code and pulls captured leads, via the hosted Trendstec Reply MCP server.
 
 ### Communication & Writing
 
